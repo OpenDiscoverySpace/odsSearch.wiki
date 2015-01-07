@@ -3,7 +3,7 @@ Welcome to the odsSearch wiki!
 This wiki sketches notes we currently make about the odsSearch progress.
 
 
-== Roadmap for the search ==
+## Roadmap for the search
 
 - (December-January: syncing among developers)
 - January 9th: developer-internal test-suite and cleanup of the beta
@@ -19,7 +19,8 @@ This wiki sketches notes we currently make about the odsSearch progress.
 Do note, that each deployment may require a reindexing that may be as long as 1 month.
 
 
-== Current task list ==
+## Current task list
+
 * Gather sample docs for the dev set-up (Christoph and Martin)
 * Set-up into VPN and dev (Christoph and Martin)
 * Bring back a few features into SOLR: (Paul)
