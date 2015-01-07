@@ -21,9 +21,9 @@ Do note, that each deployment may require a reindexing that may be as long as 1 
 
 ## Current task list
 
-* Gather sample docs for the dev set-up (Christoph and Martin)
-* Set-up into VPN and dev (Christoph and Martin)
-* Bring back a few features into SOLR: (Paul)
-** Logging queries
-** solr/itas
-* Empty SOLR and populate with test-suite
+- Gather sample docs for the dev set-up (Christoph and Martin)
+- Set-up into VPN and dev (IntraSoft, Christoph and Martin)
+- Bring back a few features into SOLR: (Paul)
+  - Logging queries
+  - solr/itas
+- Empty SOLR and populate with test-suite
