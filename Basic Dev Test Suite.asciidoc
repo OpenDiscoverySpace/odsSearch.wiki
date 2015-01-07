@@ -1,9 +1,9 @@
-http://www.opendiscoveryspace.eu/edu-object/dynamic-geometry-sketches-897<br>
-http://portal.opendiscoveryspace.eu/de/edu-object/thales-14854<br>
-http://portal.opendiscoveryspace.eu/es/edu-object/diapositiva-1-34030<br>
-http://portal.opendiscoveryspace.eu/de/edu-object/satz-des-thales-losung-16837<br>
-http://portal.opendiscoveryspace.eu/de/edu-object/tangenten-und-der-satz-des-thales-losung-15321<br>
-http://portal.opendiscoveryspace.eu/fr/edu-object/introduction-au-theoreme-de-thales-16189<br>
+http://www.opendiscoveryspace.eu/edu-object/dynamic-geometry-sketches-897
+http://portal.opendiscoveryspace.eu/de/edu-object/thales-14854
+http://portal.opendiscoveryspace.eu/es/edu-object/diapositiva-1-34030
+http://portal.opendiscoveryspace.eu/de/edu-object/satz-des-thales-losung-16837
+http://portal.opendiscoveryspace.eu/de/edu-object/tangenten-und-der-satz-des-thales-losung-15321
+http://portal.opendiscoveryspace.eu/fr/edu-object/introduction-au-theoreme-de-thales-16189
 http://portal.opendiscoveryspace.eu/fr/edu-object/introduction-au-theoreme-de-thales-16286
 http://portal.opendiscoveryspace.eu/edu-object/tangenten-und-der-satz-des-thales-15240
 http://portal.opendiscoveryspace.eu/fr/edu-object/theoreme-de-thales-17308
