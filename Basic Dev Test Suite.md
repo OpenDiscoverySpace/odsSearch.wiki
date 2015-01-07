@@ -101,3 +101,23 @@
 .http://portal.opendiscoveryspace.eu/edu-object/african-savanna-community-web-663736
 
 .http://portal.opendiscoveryspace.eu/edu-object/food-vision-305315
+
+.http://www.opendiscoveryspace.eu/edu-object/group-research-664718
+
+.http://www.opendiscoveryspace.eu/edu-object/film-665141
+
+.http://www.opendiscoveryspace.eu/edu-object/david-hockneys-dog-days-636953
+
+.http://www.opendiscoveryspace.eu/edu-object/guard-dog-theory-199961
+
+.http://www.opendiscoveryspace.eu/edu-object/analysis-spreads-dollareuro-and-deutsche-markdollar-foreign-exchange-markets-185869
+
+.http://www.opendiscoveryspace.eu/edu-object/monetary-disequilibria-and-eurodollar-exchange-rate-766608
+
+.http://www.opendiscoveryspace.eu/edu-object/european-way-security-madrid-report-human-security-study-group-176610
+
+.http://www.opendiscoveryspace.eu/edu-object/nuevas-tendencias-de-la-comunicacion-en-espana-el-flash-mob-en-el-caso-de-los-atentados
+
+.http://www.opendiscoveryspace.eu/edu-object/villa-stuttgart-germany-architect-alexander-brenner-789454
+
+.http://www.opendiscoveryspace.eu/es/edu-object/msc-mercedes-bano-hifong-45588
