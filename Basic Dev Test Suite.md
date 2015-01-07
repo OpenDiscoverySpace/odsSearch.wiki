@@ -191,3 +191,9 @@
 .http://portal.opendiscoveryspace.eu/edu-object/shetland-aquaculture-307509
 
 .http://portal.opendiscoveryspace.eu/edu-object/farmed-fresh-salmon-304566
+
+.http://www.opendiscoveryspace.eu/es/edu-object/leccion-excel-65012
+
+.http://www.opendiscoveryspace.eu/es/edu-object/powerpoint-presentation-66719
+
+.http://www.opendiscoveryspace.eu/es/edu-object/sensibilidad-de-ocho-cultivares-de-patata-al-ozono-306740
