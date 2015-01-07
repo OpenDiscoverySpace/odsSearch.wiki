@@ -1,9 +1,9 @@
-http://www.opendiscoveryspace.eu/edu-object/dynamic-geometry-sketches-897
-http://portal.opendiscoveryspace.eu/de/edu-object/thales-14854
-http://portal.opendiscoveryspace.eu/es/edu-object/diapositiva-1-34030
-http://portal.opendiscoveryspace.eu/de/edu-object/satz-des-thales-losung-16837
-http://portal.opendiscoveryspace.eu/de/edu-object/tangenten-und-der-satz-des-thales-losung-15321
-http://portal.opendiscoveryspace.eu/fr/edu-object/introduction-au-theoreme-de-thales-16189
+http://www.opendiscoveryspace.eu/edu-object/dynamic-geometry-sketches-897<br>
+http://portal.opendiscoveryspace.eu/de/edu-object/thales-14854<br>
+http://portal.opendiscoveryspace.eu/es/edu-object/diapositiva-1-34030<br>
+http://portal.opendiscoveryspace.eu/de/edu-object/satz-des-thales-losung-16837<br>
+http://portal.opendiscoveryspace.eu/de/edu-object/tangenten-und-der-satz-des-thales-losung-15321<br>
+http://portal.opendiscoveryspace.eu/fr/edu-object/introduction-au-theoreme-de-thales-16189<br>
 http://portal.opendiscoveryspace.eu/fr/edu-object/introduction-au-theoreme-de-thales-16286
 http://portal.opendiscoveryspace.eu/edu-object/tangenten-und-der-satz-des-thales-15240
 http://portal.opendiscoveryspace.eu/fr/edu-object/theoreme-de-thales-17308
@@ -18,3 +18,9 @@ http://portal.opendiscoveryspace.eu/edu-object/real-time-data-norway-challenges-
 http://portal.opendiscoveryspace.eu/edu-object/time-series-properties-rating-system-based-financial-ratios-763036
 http://portal.opendiscoveryspace.eu/edu-object/money-demand-banking-time-economy-761741
 http://portal.opendiscoveryspace.eu/edu-object/new-panel-data-treatment-heterogeneity-time-trends-761142
+http://www.opendiscoveryspace.eu/edu-object/turnsaal-volksschule-neumarkt-619802
+http://www.opendiscoveryspace.eu/edu-object/west-virginia-independence-hall-581834
+http://www.opendiscoveryspace.eu/de/edu-object/inklusion-einfuehrung-von-formen-des-behindertensports-rollstuhlbasketball
+http://www.opendiscoveryspace.eu/de/edu-object/keytonature-dryades-corylus-colurna-l-baum-hasel-511164
+http://www.opendiscoveryspace.eu/edu-object/short-term-long-term-employment-effects-football-world-cup-1974-germany-773441
+http://www.opendiscoveryspace.eu/de/edu-object/die-zahl-pi-losung-15121
