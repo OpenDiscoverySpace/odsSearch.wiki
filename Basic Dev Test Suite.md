@@ -49,3 +49,24 @@
 .http://www.opendiscoveryspace.eu/edu-object/short-term-long-term-employment-effects-football-world-cup-1974-germany-773441
 
 .http://www.opendiscoveryspace.eu/de/edu-object/die-zahl-pi-losung-15121
+
+.http://www.opendiscoveryspace.eu/edu-object/5e-instructional-model-667643
+
+.http://www.opendiscoveryspace.eu/es/edu-object/representacion-de-logax-y-loga-1x-16135
+
+.http://www.opendiscoveryspace.eu/edu-object/state-worlds-forests-2007-306135
+
+.http://www.opendiscoveryspace.eu/edu-object/mystery-game-break-code-18317
+
+.http://www.opendiscoveryspace.eu/edu-object/brachiosaurus-666971
+
+.http://www.opendiscoveryspace.eu/de/edu-object/binomische-formeln-17023
+
+.http://www.opendiscoveryspace.eu/edu-object/charles-lyell-geologe-664941
+
+.http://www.opendiscoveryspace.eu/es/edu-object/alimentos-ecologicos-para-escolares-de-andalucia-recetario-2-comer-sano-es-divertido
+
+.http://www.opendiscoveryspace.eu/es/edu-object/el-concepto-y-el-metodo-en-economia-51803
+
+.http://www.opendiscoveryspace.eu/es/edu-object/manual-para-el-escritor-y-el-critico-28132
+
