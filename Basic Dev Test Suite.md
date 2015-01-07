@@ -70,3 +70,34 @@
 
 .http://www.opendiscoveryspace.eu/es/edu-object/manual-para-el-escritor-y-el-critico-28132
 
+.http://portal.opendiscoveryspace.eu/edu-object/solar-system-674382
+
+.http://portal.opendiscoveryspace.eu/edu-object/inner-planets-solar-system-674785
+
+.http://portal.opendiscoveryspace.eu/edu-object/planet-venus-674949
+
+.http://portal.opendiscoveryspace.eu/edu-object/planet-earth-673586
+
+.http://portal.opendiscoveryspace.eu/edu-object/planet-uranus-674191
+
+.http://portal.opendiscoveryspace.eu/edu-object/planet-jupiter-674661
+
+.http://portal.opendiscoveryspace.eu/edu-object/exploration-planet-mars-673724
+
+.http://portal.opendiscoveryspace.eu/edu-object/extrasolar-planets-675097
+
+.http://portal.opendiscoveryspace.eu/edu-object/structure-saturn-rings-673811
+
+.http://portal.opendiscoveryspace.eu/edu-object/vegan-society-307222
+
+.http://portal.opendiscoveryspace.eu/ro/edu-object/nutritia-pasarilor-sistem-ecologic-306919
+
+.http://portal.opendiscoveryspace.eu/edu-object/find-out-what-ants-eat-262312
+
+.http://portal.opendiscoveryspace.eu/edu-object/supply-chain-263516
+
+.http://portal.opendiscoveryspace.eu/edu-object/valuating-biodiversity-services-food-agriculture-and-rural-development-greece-263174
+
+.http://portal.opendiscoveryspace.eu/edu-object/african-savanna-community-web-663736
+
+.http://portal.opendiscoveryspace.eu/edu-object/food-vision-305315
