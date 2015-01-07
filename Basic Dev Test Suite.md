@@ -141,3 +141,17 @@
 .http://portal.opendiscoveryspace.eu/edu-object/oresund-brucke-625941
 
 .http://portal.opendiscoveryspace.eu/edu-object/schloss-grosslobming-593393
+
+.http://www.opendiscoveryspace.eu/edu-object/smart-topological-geometry-interactive-tool-coordination-spatial-topology-and-geometry
+
+.http://www.opendiscoveryspace.eu/edu-object/predicting-indoor-pm25-outdoor-origin-testing-transient-size-resolved-model-using
+
+.http://www.opendiscoveryspace.eu/edu-object/conservation-and-natural-resources-water-resources-amend-chapter-5-title-12-official-code
+
+.http://www.opendiscoveryspace.eu/es/edu-object/parabola-16150
+
+.http://www.opendiscoveryspace.eu/es/edu-object/anillos-olimpicos-15258
+
+.http://www.opendiscoveryspace.eu/de/edu-object/albert-einstein-mocern-673832
+
+.http://www.opendiscoveryspace.eu/de/edu-object/erforschung-des-unsichtbaren-675411
