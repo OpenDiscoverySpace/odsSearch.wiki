@@ -4,6 +4,10 @@ LAFLOR/Sidweb3.6.md5.598dfa2e8bb3c8a6609b097f689c28.xml
 
 public://osrfiles/xml/albert_einstein.xml
 
+LAFLOR/Sidweb3.6.md5.6ade85b22c20582f5d90dd2a22b520db.xml
+
+LAFLOR/Sidweb3.6.md5.94b742c0ddf3040c221e2b5d7404b3a.xml
+
 
 
 
