@@ -56,6 +56,13 @@ LAFLOR/Sidweb3.6.md5.cebcceafe2a15b3198bc9d44df4a94f.xml
 
 I2GEO/Coll_mmikula.DieZahlPi.xml
 
+LAFLOR/14479.xml
+
+LAFLOR/Sidweb3.6.md5.8a3e1a3acc0b7213e6a0145811fdda.xml
+
+LAFLOR/Sidweb3.6.md5.87b578a123cafa0f5ef76e3fe8a32d2.xml
+
+OPENSCOUT_HEALTHY/oai_eprints.lse.ac.uk_39639.xml
 
 
 
