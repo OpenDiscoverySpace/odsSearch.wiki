@@ -22,6 +22,25 @@ LAFLOR/Sidweb3.6.md5.5430b5d481bcef87e6ed55e97b84d973.xml
 
 LAFLOR/22376.xml
 
+SIVECO/metadata.SIVECO_BIO010EN.xml
+
+public://osrfiles/xml/plantscafe.xml
+
+OPENSCOUT_HEALTHY/oai_eprints.lse.ac.uk_33138.xml
+
+LAPROF/267.xml
+
+LAFLOR/Sidweb3.6.md5.ebb04efb777f16f3865fe6b7dbb8b4a.xml
+
+LAFLOR/Sidweb3.6.md5.58a4a1361424e0631c43e0d370368465.xml
+
+LAFLOR/Sidweb3.6.md5.84c5d8fa4d54d8cb50fad8de6a5eb836.xml
+
+OPENSCOUT_HEALTHY/http_.s..s.businesscasestudies.co.uk.s.skoda.s.swot-analysis-in-action.s..xml
+
+OPENSCOUT_HEALTHY/http_.s..s.www.referenceforbusiness.com.s.industries.s.Transportation-Communications-Utilities.s.Rental-Railroad-Cars.html.xml
+
+
 
 
 http://www.opendiscoveryspace.eu/edu-object/dynamic-geometry-sketches-897
