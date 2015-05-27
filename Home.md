@@ -13,6 +13,7 @@ For odsdev.hoplahup.net: Die Zahl Pi
 * [Drupal user view](http://odsdev.hoplahup.net/de/edu-object/die-zahl-pi-82834) and [Drupal user edit](http://odsdev.hoplahup.net/node/82834/edit)
 * [Drupal devel](http://odsdev.hoplahup.net/node/82834/devel) (all fields in the DB)
 * [SOLR posted fields](http://odsdev.hoplahup.net/node/82834/devel/solr/apachesolr%3Asolr/entity)
+* [ods dev's latest posts](http://odsdev.hoplahup.net/solr/postBodies/)
 * [SOLR stored fields](http://odsdev.hoplahup.net/solr/collection1/itas?q=entity_id%3A82834&debugQuery=true) (click: _toggle all fields_)
 
 
